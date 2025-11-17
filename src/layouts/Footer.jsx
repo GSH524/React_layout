@@ -3,7 +3,7 @@ import React from 'react'
 const Footer = () => {
   let style={
     color:"white",
-    backgroundColor:"navy",
+    background: "transparent",
     textAlign:"center",
     height:"3rem",
     padding:"0.6rem"
